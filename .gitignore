@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# dbt
+dbt_modules/
+target/
+logs/
+.dbt/
+profiles.yml
+
+# OS / Editors
+.DS_Store
+.idea/
+.vscode/
+
+
+# Terraform (CRITICAL SECURITY)
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+*.tfplan
+.terraform.lock.hcl 
+var_file.tfvars
+
+# Crash logs
+crash.log

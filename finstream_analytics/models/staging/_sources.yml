@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: finstream_raw
+    database: FINSTREAM_DB
+    schema: PUBLIC
+    tables:
+      - name: RAW_BRANCHES
+      - name: RAW_EMPLOYEES
+      - name: RAW_USERS
+      - name: RAW_ACCOUNTS
+      - name: RAW_LOANS
+      - name: RAW_TRANSACTIONS
